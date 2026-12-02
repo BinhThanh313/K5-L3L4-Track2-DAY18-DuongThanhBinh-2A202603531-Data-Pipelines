@@ -5,8 +5,8 @@
 - **Họ và tên:** Dương Thanh Bình
 - **MSSV:** 2A202603531
 - **Lớp:** K5 · L3/L4 · Track2 *H201*
-- **Repo bài nộp:** `K5-L3L4-Track2-DAY18-DuongThanhBinh-2A202603531-Data-Pipelines`
-- **Commit được nộp:** *(điền mã commit sau khi `git commit`)*
+- **Repo bài nộp:** https://github.com/BinhThanh313/K5-L3L4-Track2-DAY18-DuongThanhBinh-2A202603531-Data-Pipelines
+- **Commit được nộp:** `6b55ba3` (code M1–M5 và log kiểm thử; cập nhật mã commit vào báo cáo ở commit tiếp theo)
 - **Python, hệ điều hành và phiên bản dependency thực tế:**
   - Python: `3.12.8`
   - Hệ điều hành: `Windows-11-10.0.26300-SP0`
